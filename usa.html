@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>United States of America</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="theme" class="hidden">
+
+  <div class="page">
+    <!-- Шапка сайта -->
+    <header class="header">
+      <a href="index.html" class="logo">Where in the world?</a>
+      <nav class="nav">
+        <a href="index.html">Countries</a>
+        <a href="compare.html">Compare</a>
+      </nav>
+      <!-- label связан с чекбоксом id="theme": клик по нему включает тёмную тему -->
+      <label for="theme" class="theme-btn">&#9790; Dark Mode</label>
+    </header>
+
+    <main class="container">
+      <a href="index.html" class="back-btn">&larr; Back</a>
+
+      <div class="detail">
+        <img src="https://flagcdn.com/w640/us.png" alt="Flag of United States of America">
+
+        <div class="detail-info">
+          <h1>United States of America</h1>
+
+          <div class="columns">
+            <div>
+              <p><b>Native Name:</b> United States</p>
+              <p><b>Population:</b> 329,484,123</p>
+              <p><b>Region:</b> Americas</p>
+              <p><b>Sub Region:</b> North America</p>
+              <p><b>Capital:</b> Washington, D.C.</p>
+            </div>
+            <div>
+              <p><b>Top Level Domain:</b> .us</p>
+              <p><b>Currencies:</b> United States dollar</p>
+              <p><b>Languages:</b> English</p>
+            </div>
+          </div>
+
+          <div class="borders">
+            <b>Border Countries:</b>
+            <span class="border-btn">Canada</span>
+            <span class="border-btn">Mexico</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+      <p>Where in the world? &copy; 2026 &middot; Web programming, individual work</p>
+      <p>Flags: flagcdn.com &middot; Design: Frontend Mentor</p>
+    </footer>
+  </div>
+</body>
+</html>

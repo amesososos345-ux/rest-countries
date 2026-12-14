@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="theme" class="hidden">
+
+  <div class="page">
+    <!-- Шапка сайта -->
+    <header class="header">
+      <a href="index.html" class="logo">Where in the world?</a>
+      <nav class="nav">
+        <a href="index.html">Countries</a>
+        <a href="compare.html">Compare</a>
+      </nav>
+      <!-- label связан с чекбоксом id="theme": клик по нему включает тёмную тему -->
+      <label for="theme" class="theme-btn">&#9790; Dark Mode</label>
+    </header>
+
+    <main class="container">
+      <a href="index.html" class="back-btn">&larr; Back</a>
+
+      <div class="detail">
+        <img src="https://flagcdn.com/w640/jp.png" alt="Flag of Japan">
+
+        <div class="detail-info">
+          <h1>Japan</h1>
+
+          <div class="columns">
+            <div>
+              <p><b>Native Name:</b> 日本</p>
+              <p><b>Population:</b> 125,836,021</p>
+              <p><b>Region:</b> Asia</p>
+              <p><b>Sub Region:</b> Eastern Asia</p>
+              <p><b>Capital:</b> Tokyo</p>
+            </div>
+            <div>
+              <p><b>Top Level Domain:</b> .jp</p>
+              <p><b>Currencies:</b> Japanese yen</p>
+              <p><b>Languages:</b> Japanese</p>
+            </div>
+          </div>
+
+          <div class="borders">
+            <b>Border Countries:</b>
+            <span>No border countries</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+      <p>Where in the world? &copy; 2026 &middot; Web programming, individual work</p>
+      <p>Flags: flagcdn.com &middot; Design: Frontend Mentor</p>
+    </footer>
+  </div>
+</body>
+</html>

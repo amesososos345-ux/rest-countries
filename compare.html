@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare countries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="theme" class="hidden">
+
+  <div class="page">
+    <!-- Шапка сайта -->
+    <header class="header">
+      <a href="index.html" class="logo">Where in the world?</a>
+      <nav class="nav">
+        <a href="index.html">Countries</a>
+        <a href="compare.html">Compare</a>
+      </nav>
+      <!-- label связан с чекбоксом id="theme": клик по нему включает тёмную тему -->
+      <label for="theme" class="theme-btn">&#9790; Dark Mode</label>
+    </header>
+
+    <main class="container">
+      <h1 class="page-title">Compare countries</h1>
+
+      <!-- Таблица (Week 2: tables) -->
+      <div class="table-box">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Country</th>
+              <th>Capital</th>
+              <th>Region</th>
+              <th>Population</th>
+              <th>Currency</th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/de.png" alt=""> <a href="germany.html">Germany</a></td>
+            <td>Berlin</td>
+            <td>Europe</td>
+            <td>83,240,525</td>
+            <td>Euro</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/us.png" alt=""> <a href="usa.html">United States of America</a></td>
+            <td>Washington, D.C.</td>
+            <td>Americas</td>
+            <td>329,484,123</td>
+            <td>United States dollar</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/br.png" alt=""> <a href="brazil.html">Brazil</a></td>
+            <td>Brasília</td>
+            <td>Americas</td>
+            <td>212,559,409</td>
+            <td>Brazilian real</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/is.png" alt=""> <a href="iceland.html">Iceland</a></td>
+            <td>Reykjavik</td>
+            <td>Europe</td>
+            <td>366,425</td>
+            <td>Icelandic króna</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/af.png" alt=""> <a href="afghanistan.html">Afghanistan</a></td>
+            <td>Kabul</td>
+            <td>Asia</td>
+            <td>40,218,234</td>
+            <td>Afghan afghani</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/ax.png" alt=""> <a href="aland.html">Åland Islands</a></td>
+            <td>Mariehamn</td>
+            <td>Europe</td>
+            <td>29,458</td>
+            <td>Euro</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/al.png" alt=""> <a href="albania.html">Albania</a></td>
+            <td>Tirana</td>
+            <td>Europe</td>
+            <td>2,837,743</td>
+            <td>Albanian lek</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/dz.png" alt=""> <a href="algeria.html">Algeria</a></td>
+            <td>Algiers</td>
+            <td>Africa</td>
+            <td>44,700,000</td>
+            <td>Algerian dinar</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/be.png" alt=""> <a href="belgium.html">Belgium</a></td>
+            <td>Brussels</td>
+            <td>Europe</td>
+            <td>11,555,997</td>
+            <td>Euro</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/az.png" alt=""> <a href="azerbaijan.html">Azerbaijan</a></td>
+            <td>Baku</td>
+            <td>Asia</td>
+            <td>10,110,116</td>
+            <td>Azerbaijani manat</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/jp.png" alt=""> <a href="japan.html">Japan</a></td>
+            <td>Tokyo</td>
+            <td>Asia</td>
+            <td>125,836,021</td>
+            <td>Japanese yen</td>
+          </tr>
+          <tr>
+            <td><img src="https://flagcdn.com/w40/au.png" alt=""> <a href="australia.html">Australia</a></td>
+            <td>Canberra</td>
+            <td>Oceania</td>
+            <td>25,687,041</td>
+            <td>Australian dollar</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Where in the world? &copy; 2026 &middot; Web programming, individual work</p>
+      <p>Flags: flagcdn.com &middot; Design: Frontend Mentor</p>
+    </footer>
+  </div>
+</body>
+</html>

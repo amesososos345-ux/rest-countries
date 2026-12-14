@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REST Countries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ВАЖНО: чекбокс и радио-кнопки стоят ПЕРЕД блоком .page,
+       иначе CSS не сможет ими управлять (селектор ~) -->
+  <input type="checkbox" id="theme" class="hidden">
+
+  <input type="radio" name="region" id="all" class="hidden" checked>
+  <input type="radio" name="region" id="africa" class="hidden">
+  <input type="radio" name="region" id="americas" class="hidden">
+  <input type="radio" name="region" id="asia" class="hidden">
+  <input type="radio" name="region" id="europe" class="hidden">
+  <input type="radio" name="region" id="oceania" class="hidden">
+
+  <div class="page">
+    <!-- Шапка сайта -->
+    <header class="header">
+      <a href="index.html" class="logo">Where in the world?</a>
+      <nav class="nav">
+        <a href="index.html">Countries</a>
+        <a href="compare.html">Compare</a>
+      </nav>
+      <!-- label связан с чекбоксом id="theme": клик по нему включает тёмную тему -->
+      <label for="theme" class="theme-btn">&#9790; Dark Mode</label>
+    </header>
+
+    <main class="container">
+
+      <div class="toolbar">
+        <!-- Поле поиска (без JavaScript искать не может, это только внешний вид) -->
+        <input type="text" class="search" placeholder="&#128269;  Search for a country...">
+
+        <!-- Выпадающий список: тег <details> открывается и закрывается сам, без JS -->
+        <details class="dropdown">
+          <summary>Filter by Region</summary>
+          <div class="menu">
+            <label for="all">All</label>
+            <label for="africa">Africa</label>
+            <label for="americas">Americas</label>
+            <label for="asia">Asia</label>
+            <label for="europe">Europe</label>
+            <label for="oceania">Oceania</label>
+          </div>
+        </details>
+      </div>
+
+      <!-- Карточки стран -->
+      <div class="grid">
+        <a href="germany.html" class="card europe">
+          <img src="https://flagcdn.com/w320/de.png" alt="Flag of Germany">
+          <div class="card-info">
+            <h2>Germany</h2>
+            <p><b>Population:</b> 83,240,525</p>
+            <p><b>Region:</b> Europe</p>
+            <p><b>Capital:</b> Berlin</p>
+          </div>
+        </a>
+
+        <a href="usa.html" class="card americas">
+          <img src="https://flagcdn.com/w320/us.png" alt="Flag of United States of America">
+          <div class="card-info">
+            <h2>United States of America</h2>
+            <p><b>Population:</b> 329,484,123</p>
+            <p><b>Region:</b> Americas</p>
+            <p><b>Capital:</b> Washington, D.C.</p>
+          </div>
+        </a>
+
+        <a href="brazil.html" class="card americas">
+          <img src="https://flagcdn.com/w320/br.png" alt="Flag of Brazil">
+          <div class="card-info">
+            <h2>Brazil</h2>
+            <p><b>Population:</b> 212,559,409</p>
+            <p><b>Region:</b> Americas</p>
+            <p><b>Capital:</b> Brasília</p>
+          </div>
+        </a>
+
+        <a href="iceland.html" class="card europe">
+          <img src="https://flagcdn.com/w320/is.png" alt="Flag of Iceland">
+          <div class="card-info">
+            <h2>Iceland</h2>
+            <p><b>Population:</b> 366,425</p>
+            <p><b>Region:</b> Europe</p>
+            <p><b>Capital:</b> Reykjavik</p>
+          </div>
+        </a>
+
+        <a href="afghanistan.html" class="card asia">
+          <img src="https://flagcdn.com/w320/af.png" alt="Flag of Afghanistan">
+          <div class="card-info">
+            <h2>Afghanistan</h2>
+            <p><b>Population:</b> 40,218,234</p>
+            <p><b>Region:</b> Asia</p>
+            <p><b>Capital:</b> Kabul</p>
+          </div>
+        </a>
+
+        <a href="aland.html" class="card europe">
+          <img src="https://flagcdn.com/w320/ax.png" alt="Flag of Åland Islands">
+          <div class="card-info">
+            <h2>Åland Islands</h2>
+            <p><b>Population:</b> 29,458</p>
+            <p><b>Region:</b> Europe</p>
+            <p><b>Capital:</b> Mariehamn</p>
+          </div>
+        </a>
+
+        <a href="albania.html" class="card europe">
+          <img src="https://flagcdn.com/w320/al.png" alt="Flag of Albania">
+          <div class="card-info">
+            <h2>Albania</h2>
+            <p><b>Population:</b> 2,837,743</p>
+            <p><b>Region:</b> Europe</p>
+            <p><b>Capital:</b> Tirana</p>
+          </div>
+        </a>
+
+        <a href="algeria.html" class="card africa">
+          <img src="https://flagcdn.com/w320/dz.png" alt="Flag of Algeria">
+          <div class="card-info">
+            <h2>Algeria</h2>
+            <p><b>Population:</b> 44,700,000</p>
+            <p><b>Region:</b> Africa</p>
+            <p><b>Capital:</b> Algiers</p>
+          </div>
+        </a>
+
+        <a href="belgium.html" class="card europe">
+          <img src="https://flagcdn.com/w320/be.png" alt="Flag of Belgium">
+          <div class="card-info">
+            <h2>Belgium</h2>
+            <p><b>Population:</b> 11,555,997</p>
+            <p><b>Region:</b> Europe</p>
+            <p><b>Capital:</b> Brussels</p>
+          </div>
+        </a>
+
+        <a href="azerbaijan.html" class="card asia">
+          <img src="https://flagcdn.com/w320/az.png" alt="Flag of Azerbaijan">
+          <div class="card-info">
+            <h2>Azerbaijan</h2>
+            <p><b>Population:</b> 10,110,116</p>
+            <p><b>Region:</b> Asia</p>
+            <p><b>Capital:</b> Baku</p>
+          </div>
+        </a>
+
+        <a href="japan.html" class="card asia">
+          <img src="https://flagcdn.com/w320/jp.png" alt="Flag of Japan">
+          <div class="card-info">
+            <h2>Japan</h2>
+            <p><b>Population:</b> 125,836,021</p>
+            <p><b>Region:</b> Asia</p>
+            <p><b>Capital:</b> Tokyo</p>
+          </div>
+        </a>
+
+        <a href="australia.html" class="card oceania">
+          <img src="https://flagcdn.com/w320/au.png" alt="Flag of Australia">
+          <div class="card-info">
+            <h2>Australia</h2>
+            <p><b>Population:</b> 25,687,041</p>
+            <p><b>Region:</b> Oceania</p>
+            <p><b>Capital:</b> Canberra</p>
+          </div>
+        </a>
+      </div>
+
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+      <p>Where in the world? &copy; 2026 &middot; Web programming, individual work</p>
+      <p>Flags: flagcdn.com &middot; Design: Frontend Mentor</p>
+    </footer>
+  </div>
+</body>
+</html>

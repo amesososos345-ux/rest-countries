@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brazil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="theme" class="hidden">
+
+  <div class="page">
+    <!-- Шапка сайта -->
+    <header class="header">
+      <a href="index.html" class="logo">Where in the world?</a>
+      <nav class="nav">
+        <a href="index.html">Countries</a>
+        <a href="compare.html">Compare</a>
+      </nav>
+      <!-- label связан с чекбоксом id="theme": клик по нему включает тёмную тему -->
+      <label for="theme" class="theme-btn">&#9790; Dark Mode</label>
+    </header>
+
+    <main class="container">
+      <a href="index.html" class="back-btn">&larr; Back</a>
+
+      <div class="detail">
+        <img src="https://flagcdn.com/w640/br.png" alt="Flag of Brazil">
+
+        <div class="detail-info">
+          <h1>Brazil</h1>
+
+          <div class="columns">
+            <div>
+              <p><b>Native Name:</b> Brasil</p>
+              <p><b>Population:</b> 212,559,409</p>
+              <p><b>Region:</b> Americas</p>
+              <p><b>Sub Region:</b> South America</p>
+              <p><b>Capital:</b> Brasília</p>
+            </div>
+            <div>
+              <p><b>Top Level Domain:</b> .br</p>
+              <p><b>Currencies:</b> Brazilian real</p>
+              <p><b>Languages:</b> Portuguese</p>
+            </div>
+          </div>
+
+          <div class="borders">
+            <b>Border Countries:</b>
+            <span class="border-btn">Argentina</span>
+            <span class="border-btn">Bolivia</span>
+            <span class="border-btn">Colombia</span>
+            <span class="border-btn">Guyana</span>
+            <span class="border-btn">Paraguay</span>
+            <span class="border-btn">Peru</span>
+            <span class="border-btn">Suriname</span>
+            <span class="border-btn">Uruguay</span>
+            <span class="border-btn">Venezuela</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+      <p>Where in the world? &copy; 2026 &middot; Web programming, individual work</p>
+      <p>Flags: flagcdn.com &middot; Design: Frontend Mentor</p>
+    </footer>
+  </div>
+</body>
+</html>
